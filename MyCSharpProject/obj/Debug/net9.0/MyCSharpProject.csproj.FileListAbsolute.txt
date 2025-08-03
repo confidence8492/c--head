@@ -1,0 +1,14 @@
+/Users/powderbluefuture/Desktop/MyCSharpProject/bin/Debug/net9.0/MyCSharpProject
+/Users/powderbluefuture/Desktop/MyCSharpProject/bin/Debug/net9.0/MyCSharpProject.deps.json
+/Users/powderbluefuture/Desktop/MyCSharpProject/bin/Debug/net9.0/MyCSharpProject.runtimeconfig.json
+/Users/powderbluefuture/Desktop/MyCSharpProject/bin/Debug/net9.0/MyCSharpProject.dll
+/Users/powderbluefuture/Desktop/MyCSharpProject/bin/Debug/net9.0/MyCSharpProject.pdb
+/Users/powderbluefuture/Desktop/MyCSharpProject/obj/Debug/net9.0/MyCSharpProject.GeneratedMSBuildEditorConfig.editorconfig
+/Users/powderbluefuture/Desktop/MyCSharpProject/obj/Debug/net9.0/MyCSharpProject.AssemblyInfoInputs.cache
+/Users/powderbluefuture/Desktop/MyCSharpProject/obj/Debug/net9.0/MyCSharpProject.AssemblyInfo.cs
+/Users/powderbluefuture/Desktop/MyCSharpProject/obj/Debug/net9.0/MyCSharpProject.csproj.CoreCompileInputs.cache
+/Users/powderbluefuture/Desktop/MyCSharpProject/obj/Debug/net9.0/MyCSharpProject.dll
+/Users/powderbluefuture/Desktop/MyCSharpProject/obj/Debug/net9.0/refint/MyCSharpProject.dll
+/Users/powderbluefuture/Desktop/MyCSharpProject/obj/Debug/net9.0/MyCSharpProject.pdb
+/Users/powderbluefuture/Desktop/MyCSharpProject/obj/Debug/net9.0/MyCSharpProject.genruntimeconfig.cache
+/Users/powderbluefuture/Desktop/MyCSharpProject/obj/Debug/net9.0/ref/MyCSharpProject.dll
